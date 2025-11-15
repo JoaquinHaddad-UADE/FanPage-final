@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Contacto - Breaking Bad Fanpage</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/estiloscolores.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">
+        <span class="logo-box">Br</span>
+        <span>eaking</span>
+        <span class="logo-box">Ba</span>
+        <span>d</span>
+    </div>
+
+    <nav class="nav">
+        <a href="index.html">Inicio</a>
+        <a href="capitulos.html">Capítulos</a>
+        <a href="personajes.html">Personajes</a>
+        <a href="contacto.html">Contacto</a>
+    </nav>
+
+    <div class="font-controls">
+        <button type="button" id="btn-aumentar">A+</button>
+        <button type="button" id="btn-disminuir">A-</button>
+        <button type="button" id="btn-tema">Tema</button>
+    </div>
+</header>
+
+
+<main class="main">
+    <section class="contacto-box">
+        <h1 class="page-title">Contacto</h1>
+        <p class="page-intro">
+            Si querés contarme qué te pareció la serie o dejar un comentario,
+            completá este formulario.
+        </p>
+
+        <form class="contact-form" id="form-contacto" action="#" method="post" novalidate>
+            <div class="form-group">
+                <label for="nombre">Nombre</label>
+                <input id="nombre" name="nombre" type="text">
+            </div>
+
+            <div class="form-group">
+                <label for="apellido">Apellido</label>
+                <input id="apellido" name="apellido" type="text">
+            </div>
+
+            <div class="form-group">
+                <label for="edad">Edad</label>
+                <input id="edad" name="edad" type="number" min="1" max="120">
+            </div>
+
+            <div class="form-group">
+                <label for="comentarios">Comentarios</label>
+                <textarea id="comentarios" name="comentarios" rows="4"></textarea>
+            </div>
+
+            <button type="submit" class="btn-enviar">Enviar</button>
+        </form>
+
+        <p id="mensaje-final"></p>
+    </section>
+</main>
+
+<footer class="footer">
+    <p>Fanpage no oficial de Breaking Bad</p>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

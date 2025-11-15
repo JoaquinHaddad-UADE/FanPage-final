@@ -1,0 +1,379 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BASE */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #101010;
+    color: #f5f5f5;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.main {
+    flex: 1;
+    padding: 24px 32px;
+}
+
+.footer {
+    background-color: #000000;
+    color: #bbbbbb;
+    text-align: center;
+    padding: 10px 8px;
+    font-size: 0.85rem;
+}
+
+/* HEADER / NAV */
+
+.header {
+    background-color: #1a1f1d;
+    color: #ffffff;
+    padding: 12px 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.logo-box {
+    background-color: #0b3d2e;
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+
+.nav {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.nav a {
+    color: #f5f5f5;
+    text-decoration: none;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.95rem;
+}
+
+.nav a:hover {
+    background-color: #0b3d2e;
+}
+
+.nav a.active {
+    background-color: #0b3d2e;
+}
+
+/* CONTROLES DE FUENTE */
+
+.font-controls {
+    display: flex;
+    gap: 6px;
+}
+
+.font-controls button {
+    background-color: #0b3d2e;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    padding: 4px 8px;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+.font-controls button:hover {
+    background-color: #0d4a36;
+}
+
+/* INDEX */
+
+.hero {
+    max-width: 1000px;
+    margin: 0 auto;
+    background-color: #181d1b;
+    border-radius: 10px;
+    padding: 24px;
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.hero-text {
+    flex: 1 1 250px;
+}
+
+.hero-text h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    color: #c1e28c;
+}
+
+.hero-text p {
+    margin-bottom: 8px;
+    line-height: 1.5;
+    font-size: 0.96rem;
+}
+
+.hero-img {
+    flex: 0 1 260px;
+}
+
+.hero-img img {
+    width: 100%;
+    max-width: 260px;
+    border-radius: 10px;
+    border: 2px solid #0b3d2e;
+    display: block;
+}
+
+/* TÍTULOS GENERALES */
+
+.page-title {
+    font-size: 1.6rem;
+    margin-bottom: 8px;
+    color: #c1e28c;
+}
+
+.page-intro {
+    margin-bottom: 16px;
+    font-size: 0.96rem;
+    line-height: 1.5;
+}
+
+/* CAPÍTULOS */
+
+.capitulos-box {
+    max-width: 1000px;
+    margin: 0 auto;
+    background-color: #181d1b;
+    border-radius: 10px;
+    padding: 24px;
+}
+
+.episodios {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.episodio {
+    background-color: #121514;
+    padding: 14px;
+    border-radius: 8px;
+}
+
+.episodio h2 {
+    font-size: 1.05rem;
+    margin-bottom: 4px;
+}
+
+.episodio span {
+    font-size: 0.85rem;
+    color: #bbbbbb;
+    display: block;
+    margin-bottom: 6px;
+}
+
+.episodio p {
+    font-size: 0.95rem;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+
+.episodio a {
+    font-size: 0.9rem;
+    color: #c1e28c;
+    text-decoration: none;
+}
+
+.episodio a:hover {
+    text-decoration: underline;
+}
+
+/* PERSONAJES */
+
+.personajes-box {
+    max-width: 1000px;
+    margin: 0 auto;
+    background-color: #181d1b;
+    border-radius: 10px;
+    padding: 24px;
+}
+
+.personajes-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    margin-top: 16px;
+}
+
+.personaje {
+    background-color: #121514;
+    padding: 14px;
+    border-radius: 8px;
+}
+
+.personaje img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 8px;
+}
+
+.personaje h2 {
+    margin-bottom: 6px;
+    color: #c1e28c;
+}
+
+.personaje p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+/* CONTACTO */
+
+.contacto-box {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: #181d1b;
+    border-radius: 10px;
+    padding: 24px;
+}
+
+.contact-form {
+    margin-top: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.form-group label {
+    font-size: 0.9rem;
+}
+
+.form-group input,
+.form-group textarea {
+    background-color: #121514;
+    border: 1px solid #333333;
+    border-radius: 6px;
+    padding: 8px 10px;
+    color: #f5f5f5;
+    font-size: 0.95rem;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #c1e28c;
+}
+
+.btn-enviar {
+    background-color: #0b3d2e;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 14px;
+    font-size: 0.95rem;
+    cursor: pointer;
+}
+
+.btn-enviar:hover {
+    background-color: #0d4a36;
+}
+
+#mensaje-final {
+    margin-top: 12px;
+    font-size: 0.95rem;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .header {
+        padding: 12px 16px;
+    }
+
+    .main {
+        padding: 20px 16px;
+    }
+
+    .episodios,
+    .personajes-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* TEMA CLARO BREAKING BAD */
+
+body.tema-claro {
+    background-color: #f6f0c4;
+    color: #222222;
+}
+
+body.tema-claro .header {
+    background-color: #f1da6b;
+    color: #222222;
+}
+
+body.tema-claro .logo-box {
+    background-color: #c5a826;
+}
+
+body.tema-claro .nav a {
+    color: #222222;
+}
+
+body.tema-claro .nav a.active {
+    background-color: #c5a826;
+}
+
+body.tema-claro .nav a:hover {
+    background-color: #e6c84d;
+}
+
+body.tema-claro .hero,
+body.tema-claro .capitulos-box,
+body.tema-claro .personajes-box,
+body.tema-claro .contacto-box {
+    background-color: #fff8d6;
+}
+
+body.tema-claro .episodio,
+body.tema-claro .personaje {
+    background-color: #fff2b3;
+}
+
+body.tema-claro .footer {
+    background-color: #e0d48a;
+    color: #333333;
+}
+
+body.tema-claro .btn-enviar,
+body.tema-claro .font-controls button {
+    background-color: #c5a826;
+    color: #222222;
+}
+
+body.tema-claro .font-controls button:hover,
+body.tema-claro .btn-enviar:hover {
+    background-color: #e6c84d;
+}
